@@ -1,0 +1,19 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compile CalculatorGUI.java",
+            "type": "shell",
+            "command": "javac CalculatorGUI.java",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "Run CalculatorGUI",
+            "type": "shell",
+            "command": "java CalculatorGUI",
+            "group": "test",
+            "problemMatcher": []
+        }
+    ]
+}
